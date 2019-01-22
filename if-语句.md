@@ -1,6 +1,4 @@
 
-# if 语句
-
 
 ```python
  y = ['audi','bmw','subaru','toyota']
