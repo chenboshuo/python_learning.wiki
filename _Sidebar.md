@@ -23,3 +23,8 @@
   * [导入类](https://github.com/chenboshuo/python_learning/wiki/%E7%B1%BB#%E5%AF%BC%E5%85%A5%E7%B1%BB)
   * [python 标准库](https://github.com/chenboshuo/python_learning/wiki/%E7%B1%BB#95-python-%E6%A0%87%E5%87%86%E5%BA%93)
   * [类编码风格](https://github.com/chenboshuo/python_learning/wiki/%E7%B1%BB#95-python-%E6%A0%87%E5%87%86%E5%BA%93)
+* [异常](https://github.com/chenboshuo/python_learning/wiki/%E5%BC%82%E5%B8%B8)
+  * [else代码块](https://github.com/chenboshuo/python_learning/wiki/%E5%BC%82%E5%B8%B8#else-%E4%BB%A3%E7%A0%81%E5%9D%97)
+  * [处理FileNotFoundError](https://github.com/chenboshuo/python_learning/wiki/%E5%BC%82%E5%B8%B8#%E5%A4%84%E7%90%86filenotfounderror)
+  * [assert 断言](https://github.com/chenboshuo/python_learning/wiki/%E5%BC%82%E5%B8%B8#assert-%E6%96%AD%E8%A8%80)
+  * [EOF处理](https://github.com/chenboshuo/python_learning/wiki/%E5%BC%82%E5%B8%B8#eof%E5%A4%84%E7%90%86)
